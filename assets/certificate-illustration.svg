@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220">
+<rect x="12" y="12" width="296" height="192" fill="#fbfaf7" stroke="#b8b3a6"/>
+<rect x="21" y="21" width="278" height="174" fill="none" stroke="#e0ddd4"/>
+<g text-anchor="middle"><text x="160" y="53" fill="#5b5b5b" font-family="sans-serif" font-size="10" letter-spacing="2">ACADEMIC WRITING</text><text x="160" y="87" fill="#1a1a1a" font-family="Georgia,serif" font-size="29">Certificate</text><path d="M78 104h164M106 119h108M92 133h136" stroke="#e0ddd4"/><text x="160" y="188" fill="#5b5b5b" font-family="sans-serif" font-size="9">ILLUSTRATION</text></g>
+<path d="m146 161-5 19 19-8 19 8-5-19" fill="#a51c30"/><circle cx="160" cy="151" r="18" fill="#efece5" stroke="#a51c30"/><circle cx="160" cy="151" r="13" fill="none" stroke="#a51c30"/><path d="m160 142 2 6 6 .5-5 4 1.5 6-4.5-3-4.5 3 1.5-6-5-4 6-.5z" fill="#a51c30"/>
+</svg>

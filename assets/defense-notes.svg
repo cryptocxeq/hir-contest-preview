@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<rect width="640" height="360" fill="#efece5"/>
+<g transform="translate(72 42) rotate(3 248 140)"><rect width="496" height="278" fill="#fbfaf7" stroke="#b8b3a6"/>
+<path d="M32 68h432M32 128h432M32 188h432M32 248h432" stroke="#e0ddd4"/>
+<text x="32" y="43" font-family="Georgia,serif" font-size="24" fill="#1a1a1a">Explain the decisions.</text>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#1a1a1a"><text x="32" y="105">The question</text><text x="32" y="165">The evidence</text><text x="32" y="225">The challenge</text></g>
+<g font-family="Georgia,serif" font-style="italic" font-size="17" fill="#5b5b5b"><text x="208" y="105">Why this focus?</text><text x="208" y="165">What supports the claim?</text><text x="208" y="225">What remains uncertain?</text></g>
+<path d="M208 173h196M208 233h185" stroke="#a51c30" stroke-width="2"/>
+</g></svg>

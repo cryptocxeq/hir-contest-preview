@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<rect width="640" height="360" fill="#efece5"/>
+<g transform="translate(64 40) rotate(-3 248 140)"><rect x="0" y="0" width="504" height="282" fill="#fbfaf7" stroke="#b8b3a6"/>
+<path d="M32 74h440M32 132h440M32 192h440M32 248h440M174 74v174M330 74v174" stroke="#e0ddd4"/>
+<g font-family="Georgia,serif" fill="#1a1a1a"><text x="32" y="43" font-size="24">Read. Check. Connect.</text></g>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#5b5b5b"><text x="32" y="100">CLAIM</text><text x="194" y="100">EVIDENCE</text><text x="350" y="100">LIMITS</text><text x="32" y="158">What changed?</text><text x="194" y="158">Original report</text><text x="350" y="158">Place / period</text><text x="32" y="218">Why did it change?</text><text x="194" y="218">Compare sources</text><text x="350" y="218">Other causes?</text></g>
+<g stroke="#a51c30" fill="none" stroke-width="2"><path d="M194 166h98M350 226h92"/><path d="m445 27 7 7 12-15"/></g></g>
+</svg>
