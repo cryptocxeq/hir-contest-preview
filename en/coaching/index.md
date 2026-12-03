@@ -2,7 +2,7 @@
 
 Work with the same subject mentor from the first reading to the last revision. We’ll help you choose a question you can answer with real evidence and give you a writing schedule you can keep around school. Start with a free call to see what fits.
 
-[Find an HIR coach](/hir-contest-preview/en/contact/?topic=coaching#enquiry)[Compare coaching options](#starting)
+[Find an HIR coach](/hir-contest-preview/en/contact/?topic=coaching#enquiry)
 
 Two ways to start
 
@@ -22,84 +22,80 @@ Two scoped rounds
 
 One hour
 
-Bring two ideas, even if neither feels ready. Your mentor will help you spot which one has sources you can actually use. Leave knowing what to read next and what would make you drop the weaker idea.
+Bring two promising ideas. Your mentor will help you check whether each has usable sources and decide which question you can answer. Leave with a shortlist of records to look for.
 
 [Enquire about the one-hour clinic](/hir-contest-preview/en/contact/?topic=clinic#enquiry)
 
 ### HIR Writing Programme
 
-Five one-hour meetings over roughly four to six weeks
+Five one-hour meetings over four to six weeks
 
-Return to the same mentor as the work changes. The first review asks whether the draft makes its case. The second looks at how the revised article reads and whether a reader can trace the evidence. We agree the work between sessions at the start.
+Work with the same mentor on your question, sources, outline and two versions of your draft. Agree what to send before each meeting and what feedback to expect.
 
 [Discuss the five-meeting programme](/hir-contest-preview/en/contact/?topic=coaching#enquiry)
-
-## What a mentor asks before you pick a topic
-
-Suppose you’re interested in whether translations help parents follow school notices. One school posts its communications policy online. A second school has published a survey of parents. Before you choose a question, check what each record can tell you.
-
-How do the schools let parents request a translation?
-
-For this question, you need both schools’ instructions. The first school’s policy can tell you whether it offers translations, which languages it lists and how a parent can ask. Look for the same information from the second school before you compare.
-
-Did translations help more parents understand school notices?
-
-Read the survey question. If it only asks whether parents knew translation was available, it leaves understanding unanswered. Look for a question or observation about what parents understood. If you can’t find one, start with the first question.
-
-[Read the research question guide](/hir-contest-preview/en/resources/research-question/)
 
 ## The five meetings
 
 
 ### Pick a question
 
-Meeting 1
+Meeting One
 
-Put both ideas against the theme. Then work out what you would need to compare and whether those records exist.
+Test both ideas against the theme. Work out what you need to compare and whether the records exist.
 
 
 ### Read the best sources
 
-Meeting 2
+Meeting Two
 
-Bring the original tables, reports or laws. Check what they cover. If your sources compare different periods or groups, decide whether to change the question.
+Bring the original tables, reports or laws. Check what they cover. If two sources count different groups, decide whether to change the comparison.
 
 
 ### Outline the article
 
-Meeting 3
+Meeting Three
 
-Decide what the reader needs to know first, where the strongest evidence goes and how much room to give a rival explanation. Write the draft between meetings.
-
-
-### Review the reasoning
-
-Meeting 4 · First review
-
-Read the draft for the claim it actually makes. Decide what to cut, where the argument needs more evidence and what to revise first.
+Your mentor will read the outline with you and flag where a reader would need the missing context or a stronger source. Agree what to move or cut before you write the first draft.
 
 
-### Review the writing
+### Revise the argument
 
-Meeting 5 · Second review
+Meeting Four · First review
 
-Check what a new reader can follow, trace the sources and make a final list of checks for the file you’ll submit.
+Use your mentor’s margin comments to find where the reasoning jumps, a source is stretched or a paragraph is doing two jobs. Choose what to work on first, then revise the draft yourself.
 
-We agree review work against the applicable contest instructions. Students write, revise and submit their own entries.
 
-## Coaching for each division
+### Review the revised draft
 
-Junior division
+Meeting Five · Second review
 
-Start with a familiar invention, trace one change it produced and practise explaining a finding in plain English.
+Bring the new version. Your mentor checks whether the changes answer the first review, then flags remaining problems with clarity, grammar or citation for your final pass.
 
-Senior division
+## What happens between meetings
 
-Choose a specific question in international affairs, compare cases or evidence and test your explanation against a plausible alternative.
+At the end of each meeting, you and your mentor agree what you’ll prepare, what they’ll read and what you’ll discuss when you meet again. Here’s what that can look like as the essay takes shape.
+
+Before the outline meeting
+
+Send a working question, a rough outline and the sources behind your main claim. Your mentor reads for the link between claim and evidence. You’ll use the meeting to decide whether to narrow the question or look for a stronger record.
+
+Before the first draft review
+
+Send the draft and flag the paragraph you’re least sure about. Your mentor reads it in context and brings a short list of priorities. Agree which change to make first and what evidence you still need.
+
+Before the final meeting
+
+Send the revision with a short note on what changed. Your mentor rechecks the sections you worked on and gives you a final list of clarity and citation checks to make yourself.
 
 ## What parents hear between lessons
 
-A short update in Chinese or English can tell you what’s done, what’s due next and whether the deadline still looks realistic. For example, an update might say the student has chosen a question, found that the two reports count different groups, and will spend the next session checking a better comparison. We discuss any change to the plan before adding hours.
+Short updates are available in Chinese or English.
+
+- Work completed since the last meeting
+
+- What the student should prepare next
+
+- Any change to the timeline or agreed hours
 
 ## Questions about HIR coaching
 
@@ -119,8 +115,22 @@ Can I join if I already have a draft?
 
 Yes. For one targeted pass, [compare the draft review options](/hir-contest-preview/en/writing-services/). For regular guidance, we can discuss which milestones you still need.
 
+## How a mentor helps narrow a Theme C question
+
+Suppose you’re considering Senior Theme C, Technology, Innovation, and Power, and want to write about flood warnings. In a question clinic, your mentor would help turn that broad topic into a comparison of how cities in two countries deliver alerts to renters.
+
+Can renters sign up without a landlord’s help?
+
+Start with each city’s alert enrolment instructions. If one allows sign-up by mobile number and the other requires a property account, check whether the second city offers renters another route. Your outline can then explain which design choices affect who can sign up.
+
+Can you tell who actually received an alert?
+
+Registration instructions tell you who can sign up. To compare who actually received alerts, look for delivery figures, resident surveys or post-flood reports. If those records are missing, your mentor will help you narrow the thesis to access and explain the limit in your draft.
+
+[Read the research question guide](/hir-contest-preview/en/resources/research-question/)
+
 ## Find the right mentor for your topic
 
 Bring the student’s grade, one interest and the time they can give the essay each week. We’ll recommend a starting point and send a quote before you book.
 
-[Find an HIR coach](/hir-contest-preview/en/contact/?topic=coaching#enquiry) [Ask on WeChat](/hir-contest-preview/en/contact/#wechat)
+[Find an HIR coach](/hir-contest-preview/en/contact/?topic=coaching#enquiry)

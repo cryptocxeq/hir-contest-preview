@@ -47,7 +47,3 @@ Practice the decisions behind the work, as well as the presentation.
 Try another term or choose all stages.
 
 Clear search and filters
-
-## Use these as learning materials.
-
-Use these guides to develop your research, writing and presentation skills. Read the current submission requirements alongside them.

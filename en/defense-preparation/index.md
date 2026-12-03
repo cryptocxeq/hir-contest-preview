@@ -1,6 +1,6 @@
-# Private HIR mock defense
+# Prepare for the Defense Day
 
-Rehearse your own article before Defense Day. In one hour, you’ll give a timed presentation, face follow-up questions your tutor has written from your essay, and redo the answer that gave you the most trouble.
+Rehearse your own article before Defense Day with a mock defense. In one hour, you’ll give a timed presentation, face follow-up questions your tutor has written from your essay, and redo the answer that gave you the most trouble.
 
 [Enquire about a private mock defense](/hir-contest-preview/en/contact/?topic=defense#enquiry)[Try a practice question](#example)
 
@@ -108,7 +108,9 @@ Your feedback sheet shows where an answer went off track and gives you something
 
 “You explained why the subject mattered. They asked why you chose those two cities. Lead with what makes the cases comparable, then explain the difference that matters to your argument.”
 
-A second mock is optional. Use it for a fresh set of questions or a rerun once you’ve made the changes.
+If you book a second mock, bring the answers you’ve revised. You’ll get fresh follow-up questions drawn from your essay so you can see how well those answers hold up under a different line of questioning. Ask if a different reader is available.
+
+[Enquire about a second mock](/hir-contest-preview/en/contact/?topic=defense-follow-up#enquiry)
 
 ## Bring one page of evidence to practice
 
@@ -134,4 +136,10 @@ Yes. Try the free practice question above. We confirm the paid mock defense book
 
 Already invited? Send your date, time zone and the question you’d least like to get. We’ll confirm tutor availability and the fee.
 
-[Enquire about a private mock defense](/hir-contest-preview/en/contact/?topic=defense#enquiry) [Ask on WeChat](/hir-contest-preview/en/contact/#wechat)
+[Enquire about a private mock defense](/hir-contest-preview/en/contact/?topic=defense#enquiry)
+
+WeChat
+
+WeChat contact details will be added here.
+
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)

@@ -71,13 +71,11 @@ Fall / winter 2026 Current cycle2 January 20275 February 2027Submission preparat
 
 ### Mainland-China entry route
 
-25 November 2026 — reported registration deadline, now passed. Hanlin’s latest programme notice gives this date; its earlier notice listed 25 October. Confirm your registration with the route you used.
-
-[Read the 25 November provider notice](https://www.hanlin.com/archives/1299739)
+Confirm the registration window and submission instructions for the route you’re using. If you’ve already registered, check your confirmation for the next step.
 
 ### Direct global entry route
 
-Rolling entry; no separate closing date published by HIR. Registration and payment are required before submission, and capacity is limited. Check availability directly rather than treating 2 January as a registration deadline.
+Rolling entry, subject to capacity. Register and pay before submitting. Check availability as early as possible.
 
 [Check HIR’s entry information](https://harvardinternationalreview.com/contest)
 
@@ -261,19 +259,19 @@ WeChat
 
 WeChat contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 WhatsApp
 
 WhatsApp contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 Rednote
 
 Rednote contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 ## Before you begin
 

@@ -4,8 +4,6 @@ Keep track of the important dates and follow our registration and entry guide in
 
 ## The contest calendar
 
-CompletedCurrent cycleProjected · planning estimates
-
 Contest dates and registration
 
 CycleMainland-China registrationU.S. / other direct global registrationArticle deadlineDefense Day
@@ -14,13 +12,15 @@ Spring 2026CompletedPast closing date not verifiedRolling; separate closing date
 
 Summer 2026CompletedPast closing date not verifiedRolling; separate closing date not published24 August 20265 October 2026
 
-Fall / winter 2026Current cycle[25 November 2026](https://www.hanlin.com/archives/1299739)Provider notice · passedRolling, subject to capacity; confirm availability2 January 20275 February 2027
+Fall / winter 2026Current cycleConfirm with your registration routeRolling, subject to capacity; confirm availability2 January 20275 February 2027
 
-Spring 2027ProjectedNot announcedNot announced31 May 2027 (est.)11 July 2027 (est.)
+Spring 2027ProjectedNot announcedNot announced31 May 202711 July 2027
 
-Summer 2027ProjectedNot announcedNot announced24 August 2027 (est.)5 October 2027 (est.)
+Summer 2027ProjectedNot announcedNot announced24 August 20275 October 2027
 
-Fall / winter 2027ProjectedNot announcedNot announced2 January 2028 (est.)5 February 2028 (est.)
+Fall / winter 2027ProjectedNot announcedNot announced2 January 20285 February 2028
+
+Projected dates are for planning. Confirm deadlines before booking travel or submitting an entry.
 
 ## Dates worth knowing
 
@@ -36,19 +36,19 @@ WeChat
 
 WeChat contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 WhatsApp
 
 WhatsApp contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 Rednote
 
 Rednote contact details will be added soon.
 
-[Use the enquiry form](/hir-contest-preview/en/contact/#enquiry)
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
 
 ## A suggested preparation timeline
 

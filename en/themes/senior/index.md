@@ -40,4 +40,10 @@ What will your article leave outside its scope?
 
 Tell us where you are in your preparation. Students and parents are both welcome.
 
-[Request a consultation](/hir-contest-preview/en/contact/) [Contact on WeChat](/hir-contest-preview/en/contact/#wechat)
+[Request a consultation](/hir-contest-preview/en/contact/)
+
+WeChat
+
+WeChat contact details will be added here.
+
+[Prepare an enquiry](/hir-contest-preview/en/contact/#enquiry)
