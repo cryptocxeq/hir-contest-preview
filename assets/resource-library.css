@@ -198,9 +198,23 @@
   border-block-start-color: var(--red);
 }
 .article-next p { max-inline-size: 64ch; }
-.article-next[data-cta-placement="inline"] { background: transparent; padding: .875rem 0 0; border-block-start-color: var(--rule); }
-.article-next[data-cta-placement="inline"] h3 { margin-block: 0 .55rem; }
-.article-next[data-cta-placement="inline"] p { margin-block: 0 .4rem; }
+.article-context-action,
+.article-next[data-cta-placement="inline"] {
+  max-inline-size: 48rem;
+  margin-block: 1.75rem 2rem;
+  padding: 1.125rem 1.25rem;
+  background: var(--light);
+  border-block-start: 1px solid var(--red);
+}
+.article-context-action { display: flex; flex-wrap: wrap; align-items: center; gap: .875rem 1.25rem; }
+.article-context-action > div { flex: 1 1 20rem; }
+.article-context-action h3,
+.article-next[data-cta-placement="inline"] h3 { margin-block: 0 .4rem; }
+.article-context-action p,
+.article-next[data-cta-placement="inline"] p { margin: 0; }
+.article-next[data-cta-placement="inline"] .button { margin-block-start: .875rem; }
+.article-context-action .button,
+.article-next[data-cta-placement="inline"] .button { max-inline-size: 100%; white-space: normal; text-align: center; }
 .article-archive .button { margin-block-start: 1rem; }
 
 @media (max-width: 759px) {
