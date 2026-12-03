@@ -1,2 +1,18 @@
+# Search access; not authentication or authorization.
 User-agent: *
-Disallow: /
+Disallow: /hir-contest-preview/api/
+Disallow: /hir-contest-preview/assets/copy-research.json
+Disallow: /hir-contest-preview/assets/copy-alternatives.json
+Disallow: /hir-contest-preview/research/
+Disallow: /hir-contest-preview/.local/
+Allow: /
+
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Disallow: /hir-contest-preview/api/
+Disallow: /hir-contest-preview/assets/copy-research.json
+Disallow: /hir-contest-preview/assets/copy-alternatives.json
+Disallow: /hir-contest-preview/research/
+Disallow: /hir-contest-preview/.local/
+Allow: /
