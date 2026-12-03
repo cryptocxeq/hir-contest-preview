@@ -21,13 +21,17 @@
   margin-block: 0 1rem;
 }
 .article-lead > p:last-child { margin-block-end: 0; }
-.article-demo-copy > section:nth-of-type(odd)::before { background: var(--paper-band); }
-.article-demo-copy > section:nth-of-type(even)::before { background: var(--paper); }
+.article-demo-copy > section { --article-surface: var(--paper-band); }
+.article-demo-copy > section:nth-of-type(even) { --article-surface: var(--paper); }
+.article-demo-copy > section:nth-of-type(n)::before { background: var(--article-surface); }
 .article-demo-copy > section > h2,
 .article-demo-copy > section > h3 { text-wrap: balance; }
 .article-demo-copy > section > :is(p, blockquote, ol, ul) { max-inline-size: 68ch; }
 .article-table {
-  max-inline-size: 100%;
+  container: guide-table / inline-size;
+  inline-size: 100%;
+  max-inline-size: 52rem;
+  min-inline-size: 0;
   overflow-x: auto;
   margin-block: 1.25rem 1.75rem;
 }
@@ -37,26 +41,48 @@
 }
 .article-table table {
   inline-size: 100%;
+  table-layout: fixed;
   margin: 0;
   border-collapse: collapse;
   font: 400 .9375rem/1.55 var(--sans);
+  color: var(--ink);
+  border: 1px solid var(--rule);
 }
+.article-table table[data-columns="2"] col:first-child { inline-size: 34%; }
+.article-table table[data-columns="3"] col:first-child { inline-size: 24%; }
+.article-table table[data-columns="4"] col:first-child { inline-size: 22%; }
+.article-table table[data-columns="5"] col:first-child,
+.article-table table[data-columns="6"] col:first-child { inline-size: 19%; }
 .article-table th,
 .article-table td {
   vertical-align: top;
-  text-align: left;
+  text-align: start;
   overflow-wrap: anywhere;
+  padding: .75rem .875rem;
+  border-block-end: 1px solid var(--rule);
 }
 .article-table caption {
-  padding: .75rem 0;
+  padding: 0 0 .75rem;
   text-align: start;
   color: var(--ink);
   font-weight: 600;
 }
-.article-table thead th { background: var(--paper-band); }
+.article-table thead th { background: var(--light); font-weight: 700; }
+.article-table tbody tr { background: var(--paper); }
+.article-table tbody tr:nth-child(even) { background: var(--paper-band); }
+.article-table tbody th[scope="row"] { color: var(--ink); font-weight: 650; }
+.article-table :is(s, del) { color: var(--muted); }
+.article-style-edit { display: block; }
+.article-style-edit + .article-style-edit { margin-block-start: .4rem; }
+.article-style-edit small { display: inline-block; min-inline-size: 3.4em; margin-inline-end: .4em; font-size: .8125rem; font-weight: 650; color: var(--muted); }
 .article-cell-label { display: none; }
-.article-demo-copy section > ul,
-.article-demo-copy section > ol { padding-inline-start: 1.5rem; }
+.article-demo-copy section > :is(ul, ol) {
+  padding-inline-start: 1.45em;
+  font: 400 1.0625rem/1.7 var(--serif);
+}
+.article-demo-copy section > :is(ul, ol) li + li { margin-block-start: .45em; }
+.article-demo-copy section > :is(ul, ol) li p { font: inherit; }
+.article-demo-copy section > :is(ul, ol) li::marker { color: var(--muted); }
 .article-demo-copy section > blockquote {
   margin-inline: 0;
   padding-inline-start: 1rem;
@@ -65,13 +91,15 @@
 .guide-figure {
   max-inline-size: 48rem;
   margin: 1.5rem 0 2rem;
+  background: var(--article-surface, var(--paper));
 }
+.guide-figure--integrated { max-inline-size: 42rem; margin-block: 1.125rem 1.75rem; }
 .guide-figure img {
   display: block;
   inline-size: 100%;
   block-size: auto;
-  border: 1px solid var(--rule);
 }
+.guide-figure:is([data-figure-origin="supplied"], [data-figure-origin="generated"]) img { border: 1px solid var(--rule); }
 .guide-figure figcaption {
   color: var(--muted);
   font: 400 .875rem/1.55 var(--sans);
@@ -85,9 +113,9 @@
 }
 .resource-diagram .guide-figure { margin: 0 0 .625rem; }
 .resource-diagram--native {
-  border-block-start: 1px solid var(--rule);
-  padding: .875rem 1rem;
-  background: var(--paper);
+  border-block: 1px solid var(--rule);
+  padding: .875rem 0;
+  background: var(--article-surface, var(--paper));
 }
 .resource-diagram-title { margin: 0 0 .75rem; font: 600 1.0625rem/1.45 var(--serif); }
 .resource-diagram-text { font: 400 .875rem/1.55 var(--sans); }
@@ -113,6 +141,32 @@
 .resource-diagram-checks label { display: flex; align-items: flex-start; gap: .625rem; cursor: pointer; }
 .resource-diagram-checks input { flex: 0 0 auto; inline-size: 1rem; block-size: 1rem; accent-color: var(--red); margin: .175rem 0 0; }
 .resource-diagram-checks strong { display: block; }
+.resource-diagram-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin: .75rem 0 .125rem;
+  font: 400 .9375rem/1.55 var(--sans);
+}
+.resource-diagram-comparison > div { padding: .65rem 0 0; border-block-start: 2px solid var(--link-rule); }
+.resource-diagram-comparison dt { color: var(--ink); font-weight: 700; }
+.resource-diagram-comparison dd { margin: .35rem 0 0; }
+.resource-diagram-steps { list-style: none; margin: .75rem 0 0; padding: 0; font: 400 .9375rem/1.55 var(--sans); }
+.resource-diagram-steps li { position: relative; margin-inline-start: .5rem; padding: 0 0 1rem 1.25rem; border-inline-start: 1px solid var(--rule); }
+.resource-diagram-steps li:last-child { padding-block-end: .125rem; }
+.resource-diagram-steps li::before { content: ""; position: absolute; inset: .35rem auto auto -.29rem; inline-size: .5rem; block-size: .5rem; border-radius: 50%; background: var(--red); }
+.resource-diagram-steps strong { display: block; }
+.article-edit-example,
+.article-upload-checklist { max-inline-size: 43rem; margin-block: 1.25rem 1.75rem; border-block: 1px solid var(--rule); }
+.article-edit-example summary { padding: .85rem 0; color: var(--red); font-weight: 650; cursor: pointer; }
+.article-edit-example dl { margin: .25rem 0 1rem; }
+.article-edit-example dt { margin-block: .75rem .25rem; font: 650 .875rem/1.4 var(--sans); }
+.article-edit-example dd { margin: 0; padding-inline-start: .85rem; border-inline-start: 2px solid var(--link-rule); font: 400 1.0625rem/1.6 var(--serif); }
+.article-edit-example p { font: 400 .9375rem/1.6 var(--sans); }
+.article-upload-checklist label { display: flex; align-items: flex-start; gap: .75rem; padding: .75rem 0; cursor: pointer; font: 400 1.0625rem/1.6 var(--serif); }
+.article-upload-checklist label + label { border-block-start: 1px solid var(--rule); }
+.article-upload-checklist input { accent-color: var(--red); inline-size: 1rem; block-size: 1rem; flex: none; margin: .3rem 0 0; }
+.article-upload-checklist strong { display: block; }
 .article-source-marker { margin-inline-start: .2em; }
 .article-source-marker a { text-decoration: underline; }
 .article-source-notes {
@@ -144,16 +198,23 @@
   border-block-start-color: var(--red);
 }
 .article-next p { max-inline-size: 64ch; }
+.article-next[data-cta-placement="inline"] { background: transparent; padding: .875rem 0 0; border-block-start-color: var(--rule); }
+.article-next[data-cta-placement="inline"] h3 { margin-block: 0 .55rem; }
+.article-next[data-cta-placement="inline"] p { margin-block: 0 .4rem; }
 .article-archive .button { margin-block-start: 1rem; }
 
 @media (max-width: 759px) {
   .resource-diagram-terms { grid-template-columns: 1fr; }
   .resource-diagram-terms dd { border-block-start: 0; padding-block-start: 0; }
+}
+
+@container guide-table (max-width: 40rem) {
   .article-table table.article-table-stacked,
   .article-table-stacked caption,
   .article-table-stacked tbody,
   .article-table-stacked tbody > tr,
   .article-table-stacked tbody > tr > * { display: block; }
+  .article-table-stacked colgroup { display: none; }
   .article-table-stacked thead {
     position: absolute;
     inline-size: 1px;
@@ -170,11 +231,11 @@
   .article-table-stacked tbody > tr:last-child { border-block-end: 1px solid var(--rule); }
   .article-table-stacked tbody > tr > * {
     border: 0;
-    padding: .375rem .25rem;
+    padding: .375rem .75rem;
     inline-size: auto;
     background: transparent;
   }
-  .article-table-stacked tbody > tr > th[scope="row"]:first-child { font-weight: 650; }
+  .article-table-stacked tbody > tr > th[scope="row"]:first-child { font-weight: 700; }
   .article-cell-label {
     display: block;
     font-size: .8125rem;
